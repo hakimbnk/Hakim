@@ -1,0 +1,232 @@
+
+body {
+    margin: 0;
+    scroll-behavior: smooth;
+}
+#home{
+  background: #030915;
+  position: relative;
+  height: 970px;
+  width: 1770px;
+  overflow: hidden;
+}
+#Annonce{
+   height: 950px;
+  width: 1770px;  
+}
+.ellipse1 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 952px;
+  height: 789px;
+  position: absolute;
+  left: 1000px;
+  top: 366px;
+}
+.ellipse2 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  position: absolute;
+  left: 590px;
+  top: 184px;
+}
+.ellipse3 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 121px;
+  height: 121px;
+  position: absolute;
+  left: 147px;
+  top: 761px;
+}
+.ellipse4 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 411px;
+  height: 320px;
+  position: absolute;
+  left: -95px;
+  top: -136px;
+}
+.dream-car {
+  color: #ffffff;
+  text-align: left;
+  position: absolute;
+  left: 177px;
+  top: 454px;
+}
+.dream-car-span2 {
+  font-family: "GilroyBold-☞", sans-serif;
+  font-size: 110px;
+  font-weight: 400;
+  position: relative;
+  top: -80px;
+  left: -3px;
+}
+.find-your {
+  color: #ffffff;
+  text-align: left;
+  font-family: "GilroyBold-☞", sans-serif;
+  font-size: 80px;
+  font-weight: 400;
+  position: absolute;
+  left: 177px;
+  top: 300px;
+}
+.frame11 {
+  border-radius: 24px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 7px;
+  padding: 10px 82px 10px 82px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 50px;
+  position: absolute;
+  left: 205px;
+  top: 600px;
+  overflow: hidden;
+  transition: background-color 0.5s ease ;
+  cursor: pointer;
+}
+.contact-us {
+  color: #ffffff;
+  text-align: left;
+  font-family: "GilroyBold-☞", sans-serif;
+  font-size: 23px;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.5s ease;
+}
+.frame11:hover .contact-us{
+    color: #161c28;
+}
+.frame11:hover{
+     background-color: white;
+}
+.frame2 {
+  width: 1033px;
+  height: 61px;
+  position: absolute;
+  left: 432px;
+  top: 20px;
+}
+.frame3 {
+  width: 647px;
+  height: 40px;
+  position: absolute;
+  left: 10%;
+  top: 10px;
+}
+.frame3 a{
+    text-decoration: none;
+    color: #ffffff;
+     text-align: left;
+      font-family: "GilroyBold-☞", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+ 
+}
+.home:hover{
+    transform: scale(1.1);
+}
+.about:hover{
+    transform: scale(1.1);
+}
+.services:hover{
+    transform: scale(1.1);
+}
+.contact:hover{
+    transform: scale(1.1);
+}
+.home {
+     position: absolute;
+  left: 0px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.about {
+  position: absolute;
+  left: 161px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.services {
+     position: absolute;
+  left: 327px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.contact {
+     position: absolute;
+  left: 525px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.frame4 img{
+    width: 60px;
+    position: relative;
+    left: 3%;
+    margin-top: 22px;
+    cursor: pointer;
+}
+.frame4{
+    width: 250px;
+    margin-top: 10px;
+    position: relative;
+    height: 300px;
+    left: 95.6%;
+    background-color:#26334e;
+    border-radius: 20px 0 0 20px;
+    overflow: hidden;
+        transition: transform 1s ease;
+}
+.frame4 a{
+    text-decoration: none;
+    position: relative;
+    color: white;
+    top: 30px;
+    left: 31%;
+    font-size: 20px;
+     font-family: 'Poppins',sans-serif;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+    outline: none;
+    border: none;
+    z-index: 2;
+}
+.frame4:hover{
+ transform: translateX(-160px)
+
+}
+.dec a{
+position: relative;
+top: 90PX;
+}
+.login button{
+  color: #161c28;
+  text-align: left;
+  font-family: "GilroyBold-☞", sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  position: relative;
+  transition: transform 0.5s ease;
+  cursor: pointer;
+}
+.login button:hover{
+    transform: scale(1.1);
+}
+.image-car img{
+    width: 1100px;
+    position: relative;
+    left: 36%;
+    top: -600px;
+    box-shadow: 2px;
+    z-index: 1;
+}

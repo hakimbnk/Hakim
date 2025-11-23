@@ -1,0 +1,316 @@
+body{
+     background: #030915;
+overflow-x: hidden; 
+overflow-y: scroll;
+height: auto;
+
+}
+
+.ellipse2 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  position: absolute;
+  left: 590px;
+  top: 184px;
+}
+.ellipse3 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 121px;
+  height: 121px;
+  position: absolute;
+  left: 147px;
+  top: 761px;
+}
+.ellipse4 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 411px;
+  height: 320px;
+  position: absolute;
+  left: -95px;
+  top: -136px;
+}
+.frame4 img{
+    width: 60px;
+    position: relative;
+    left: 3%;
+    margin-top: 22px;
+    cursor: pointer;
+}
+.frame2 {
+  width: 1033px;
+  height: 61px;
+  position: absolute;
+  left: 432px;
+  top: 20px;
+}
+.frame4 img{
+    width: 60px;
+    position: relative;
+    left: 3%;
+    margin-top: 22px;
+    cursor: pointer;
+}
+.frame4{
+    width: 250px;
+    margin-top: 10px;
+    position: relative;
+    height: 300px;
+    left: 96%;
+    background-color:#26334e;
+    border-radius: 20px 0 0 20px;
+    overflow: hidden;
+        transition: transform 1s ease;
+}
+.frame4 a{
+    text-decoration: none;
+    position: relative;
+    color: white;
+    top: 30px;
+    left: 31%;
+    font-size: 20px;
+     font-family: 'Poppins',sans-serif;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+    outline: none;
+    border: none;
+    z-index: 2;
+}
+.frame4:hover{
+ transform: translateX(-160px)
+
+}
+.dec a{
+position: relative;
+top: 90PX;
+}
+
+
+.home:hover{
+    transform: scale(1.1);
+}
+.about:hover{
+    transform: scale(1.1);
+}
+.services:hover{
+    transform: scale(1.1);
+}
+.contact:hover{
+    transform: scale(1.1);
+}
+.home {
+     position: absolute;
+  left: 0px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.about {
+  position: absolute;
+  left: 161px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.services {
+     position: absolute;
+  left: 327px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.contact {
+     position: absolute;
+  left: 525px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.frame3 {
+  width: 647px;
+  height: 40px;
+  position: absolute;
+  left: 10%;
+  top: 10px;
+}
+.frame3 a{
+    text-decoration: none;
+    color: #ffffff;
+     text-align: left;
+      font-family: "GilroyBold-☞", sans-serif;
+  font-size: 32px;
+ 
+  font-weight: 400;
+ 
+}
+.rech input{
+    width: 600px;
+     border-radius: 30px;
+    height: 50px;
+ position: absolute;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    top: 30%;
+}
+.rech input::placeholder{
+    font-size: 20px;
+}
+.rech input:focus{
+    border-color: white;
+    font-size: 25px;
+}
+.rech button{
+  background-color: #0A4174;
+  border: none;
+  width: 100px;
+  height: 54px;
+  color: white;
+  position: relative;
+  left: 61.7%;
+  border-radius: 30px;
+  top: 53px;
+  transition: transform 0.5S ease;
+  cursor: pointer;
+}
+.rech button:hover{
+  transform: scale(1.1);
+}
+.rech button:active{
+  transform: scale(1.02);
+}
+
+.filtre{
+  background-color: rgb(255, 255, 255);
+  border-radius: 30px;
+  display: flex;
+  width: 400px;
+  position: relative;
+  left: 70%;
+  background-color: #7BBDE8;
+
+}
+.filtre input {
+  position: relative;
+  left: 12%;
+
+}
+.filtre label{
+  position: relative;
+  left: 15%;
+  margin-top: 10px;
+}
+.filtre button{
+  border: none;
+  width: 100px;
+  height: 50px;
+  border-radius: 30px;
+  position: relative;
+  left: 35px;
+  color: white;
+  background-color:#0A4174;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+.filtre button:hover{
+  transform: scale(1.05);
+}
+h1{
+  color: white;
+  position: relative;
+  left: 45%;
+}
+.ellipse1 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 952px;
+  height: 789px;
+  position: absolute;
+  left: 1000px;
+  top: 366px;
+}
+.ellipse2 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  position: absolute;
+  left: 590px;
+  top: 184px;
+}
+.ellipse3 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 121px;
+  height: 121px;
+  position: absolute;
+  left: 147px;
+  top: 761px;
+}
+.ellipse4 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 411px;
+  height: 320px;
+  position: absolute;
+  left: -95px;
+  top: -136px;
+}
+.container{
+  display: flex;
+  justify-content: space-around;
+text-decoration: none;
+  
+  font-size: 30px;
+   text-align: left;
+    font-family: "GilroyBold-☞", sans-serif;
+  color: white;
+  
+}
+.container a{
+  color: white;
+
+  transition: transform 1s ease;
+}
+.container a:hover{
+  color: #0A4174;
+  transform: scale(1.1);
+}
+.items-annonces{
+  transition: transform 0.5s ease;
+}
+.items-annonces:hover{
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+.btn{
+ display: flex; width:auto; 
+
+}
+.btn a{
+padding: 6px 12px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    display: inline-block;width:100%;
+    transition: transform 0.5S ease;
+}
+.red{
+  background-color: red;
+  position: relative;
+left: -30PX;
+top: 27PX;
+
+}
+.blue{
+  background-color: rgb(78, 150, 168);
+  position: relative;
+  right: 90%;
+  
+}
+.btn a:hover{
+  transform: scale(1.1);
+}
+a{
+  text-decoration: none;
+  color: black;
+}

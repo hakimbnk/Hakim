@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+    background: #030915;
+overflow: scroll;
+ scroll-behavior: smooth;
+}
+.ellipse1 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 952px;
+  height: 789px;
+  position: absolute;
+  left: 1000px;
+  top: 366px;
+  z-index: -1;
+}
+.ellipse2 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  position: absolute;
+  left: 590px;
+  top: 184px;
+  z-index: 
+  -1;
+}
+.ellipse3 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 121px;
+  height: 121px;
+  position: absolute;
+  left: 147px;
+  top: 761px;
+}
+.ellipse4 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 411px;
+  height: 320px;
+  position: absolute;
+  left: -95px;
+  top: -136px;
+}
+    .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        background-color: #022f58;
+        z-index: 1;
+        color: white;
+    }
+    h1 {
+        margin-bottom: 20px;
+        text-align: center;
+        color: white;
+    }
+    img {
+        display: block;
+        margin: 0 auto 20px;
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+    h2, h3 {
+        margin: 10px 0;
+        text-align: center;
+        background-color: #49769F;
+        height: auto;
+        border-radius: 10px;
+        color: black;
+    }
+    a img{
+        position: relative;
+    left: -380px;
+    height: 30px;
+    color: white;
+    }
+   .fav img:active{
+    background-color: red;
+   }
+</style>
+<body>
+  <div class="ellipse1"></div>
+  <div class="ellipse2"></div>
+  <div class="ellipse3"></div>
+  <div class="ellipse4"></div>
+    <div class="container">
+      <div>
+    <a href="{{url_for('annonce')}}"><img src="{{url_for('static',filename='images/arrow-left (2).png')}}" alt="left" ></a>
+    {% if fav == false : %}
+    <div class="fav"><a href="{{url_for('favoris', annonce_id=annonce['id'])}}"><img src="{{url_for('static',filename='images/heart-plus.svg')}}" alt="heart" style="width: 30px; height: 30px;position: relative;left: 360px;top:-40px"></a> </div>
+    {% else %}
+    <div class="fav"><a href="{{url_for('removefav',annonce_id=annonce['id'])}}"><img src="{{url_for('static',filename='images/heart-plus (1).svg')}}" alt="heart" style="width: 30px; height: 30px;position: relative;left: 360px;top:-40px;cursor:pointer"></a></div>
+    {% endif %}
+ <h1>Détails de l'annonce</h1>
+    <div>
+      <img src="{{ url_for('static', filename=annonce['image']) }}" alt="Image de l'annonce" style="width:800px;height:auto;">
+        <h4>Titre :<h2>{{ annonce.titre }}</h2></h4>
+        <h4>Prix: <h3>{{ annonce.prix }} DA</h3></h4>
+        <h4>Description: <h3>{{ annonce.description }}</h3></h4>
+       {% if annonce['user_id'] != session['user_id']  %}
+        <h4>Publié par: <h3>{{ annonce.username }}</h3></h4>
+        {% endif %}
+        <h4>État: 
+        {% if annonce['etat'] == 0 %}
+        <p style="color:green;">disponible</p>
+        {% elif annonce['etat'] == 1 %}
+        <p style="color:red;">vendu</p>
+        {% elif annonce['etat'] ==2 %}
+        <p style="color: gray;">en attente</p>
+        {%elif annonce['etat'] ==3 %}
+        <p style="color:red">demande refuse</p>
+        {% else %}
+        <p style="color: green;">vous avez acheter cette annonce</p>
+        {% endif %}
+        </h4>
+      {% if annonce['user_id'] == session['user_id']  %}
+      <div class="btn" style="display: flex; gap: 20px; justify-content: center; margin-top: 20px;">
+        <div><a href="{{ url_for('suppannonce', id=annonce['id']) }}" class="blue" style="padding: 10px 20px; background-color: #007BFF; color: white; text-decoration: none; border-radius: 10px;">Supprimer</a></div>
+        <div><a href="{{ url_for('pagemodif', annonce_id=annonce['id']) }}" class="red" style="padding: 10px 20px; background-color: #DC3545; color: white; text-decoration: none; border-radius: 10px;">Modifier</a></div>
+      {% else %}
+      {% if annonce.etat == 0 %}
+      <div style="display: flex; gap: 20px; justify-content: center; margin-top: 20px;">
+        <a href="{{url_for('acheter',annonce_id=annonce['id'])}}" style="padding: 10px 20px; background-color: #ff3300; color: white; text-decoration: none; border-radius: 10px;">acheter</a>
+      </div>
+      {% endif %}
+      {% endif %}
+    </div>
+    
+</div>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annonce</title>
+  <link rel="stylesheet" href="{{url_for('static' , filename='annonce.css')}}">
+</head>
+
+<body>
+  <div class="ellipse2"></div>
+
+  <div class="ellipse4"></div>
+  <div class="frame2">
+    <div class="frame3">
+      <div class="home"><a href="{{url_for('connecte')}}">Home</a></div>
+      <div class="about"><a href="#">About</a></div>
+      <div class="services"><a href="#">Services</a></div>
+      <div class="contact"><a href="#">Contact</a></div>
+    </div>
+  </div>
+  </div>
+  <div class="frame4">
+        <img
+          src="{{url_for('static',filename='images/Frame 1707480137.png')}}"
+          alt="image"
+        />
+        <div><a href="{{ url_for('annonce')}}">Annonce</a></div>
+        <div class="dec"><a href="{{url_for('logout')}}">deconnecter</a></div>
+      </div>
+  <form action="{{url_for('recherche')}}" method="GET" class="rech">
+    <input type="text" name="recherche" id="recherche" placeholder="rechercher...">
+    <button type="submit" style="position: relative;top:-46px">Recherche</button>
+  </form>
+  <form method="GET" action="{{url_for('filtre')}}" class="filtre" style="position: relative;top:-100px">
+    <div><label>Prix min : <span id="minValue">0</span> Da</label><br>
+      <input type="range" name="min_price" min="0" max="900" step="10" value="0"
+        oninput="document.getElementById('minValue').innerText = this.value">
+    </div>
+    <br><br>
+
+    <div><label>Prix max : <span id="maxValue">2000</span> Da</label><br>
+      <input type="range" name="max_price" min="1" max="2000" step="10" value="2000"
+        oninput="document.getElementById('maxValue').innerText = this.value">
+    </div>
+    <br><br>
+    <button type="submit">Filtrer</button>
+  </form>
+  <h1> les annonces:</h1>
+  <div class="container">
+    <div><a href="{{url_for('pageannonce')}}">Ajouter une annonce</a></div>
+    <div><a href="{{url_for('annonce')}}">Les annonces</a></div>
+    <div><a href="{{url_for('gotofav')}}">favories</a></div>
+    <div><a href="{{url_for('mes_annonces')}}">Mes annonces</a></div>
+    <div><a href="{{url_for('mesdemandes')}}">Mes demande</a></div>
+  </div>
+  <div class="annonce" style=" display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;border-radius:20px;
+    background-color: #161c28;">
+
+
+    {% if annonces: %}
+    {% for annonce in annonces %}
+    <a href="{{ url_for('annonce_detail', annonce_id=annonce['id']) }}">
+      <div class="items-annonces" style="   background-color: #fff;
+        border: 1px solid #ccc;
+          width: 250px;
+          padding: 15px;
+          border-radius: 15px;
+          box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+          transition: transform 0.2s ease;
+          text-align: center;
+          cursor: pointer;margin:20px">
+
+        <img src="{{ url_for('static', filename=annonce['image']) }}"
+          style="width: 100%; height: 150px; object-fit: cover; border-radius: 10px;">
+        <h2>{{ annonce['titre'] }}</h2>
+        <p>Prix: {{ annonce['prix'] }} Da</p>
+        <p>Description: {{ annonce['description'] }}</p>
+          {% if annonce['etat']=='accept'  %}
+          <p style="color: green;">votre annonce est publie avec succès</p>
+            {% elif annonce['etat']=='refuse' %}
+            <p style="color: red;">votre annonce est refuse par l administrateur</p>
+            {% else %}
+            <p style="color: gray;">votre annonce est en cours</p>
+            {% endif %}
+      
+      
+            </div>
+ </a>
+ {% endfor %}
+    
+    
+    {% else: %}
+    <p style="font-size: 40px; color:white; position:relative;left:39%">aucune annonce trouve</p>
+    {% endif %}
+  </div>
+
+</body>
+
+</html>

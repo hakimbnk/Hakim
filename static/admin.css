@@ -1,0 +1,71 @@
+body{
+    background: #030915;
+overflow-x: hidden; 
+overflow-y: scroll;
+}
+.ellipse1 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 952px;
+  height: 789px;
+  position: absolute;
+  left: 1000px;
+  top: 366px;
+}
+.frame3 {
+  width: 647px;
+  height: 40px;
+  position: absolute;
+  left: 10%;
+  top: 10px;
+}
+.frame3 a{
+    text-decoration: none;
+    color: #ffffff;
+     text-align: left;
+      font-family: "GilroyBold-☞", sans-serif;
+  font-size: 32px;
+ 
+  font-weight: 400;
+ 
+}
+   .home {
+     position: absolute;
+  left: 0px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.about {
+  position: absolute;
+  left: 161px;
+  top: 0px;
+  transition: transform 0.5s ease;
+}
+.ellipse2 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  position: absolute;
+  left: 590px;
+  top: 184px;
+}
+.ellipse3 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 121px;
+  height: 121px;
+  position: absolute;
+  left: 147px;
+  top: 761px;
+}
+.ellipse4 {
+  background: #161c28;
+  border-radius: 50%;
+  width: 411px;
+  height: 320px;
+  position: absolute;
+  left: -95px;
+  top: -136px;
+  z-index: -1;
+}
